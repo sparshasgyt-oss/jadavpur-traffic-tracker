@@ -893,3 +893,6 @@ Timestamp,Route_Name,Distance_km,Live_Duration_min,Typical_Duration_min,Delay_mi
 2026-12-10 20:12:44,Jadavpur_Stn_to_8B,1.14,4.87,6.41,0.0
 2026-12-10 20:12:45,8B_to_Sulekha,0.71,4.31,5.0,0.0
 2026-12-10 20:12:45,Sulekha_to_8B,0.91,4.29,4.69,0.0
+2026-12-11 10:14:24,Jadavpur_Stn_to_8B,1.14,4.69,6.38,0.0
+2026-12-11 10:14:24,8B_to_Sulekha,0.71,4.62,5.09,0.0
+2026-12-11 10:14:24,Sulekha_to_8B,0.71,4.54,4.74,0.0
